@@ -15,9 +15,13 @@ openclaw skills info qqbot-message-operations
 
 ## 文档
 
-- [SKILL.md](SKILL.md)：操作流程、写入确认、回滚和验证。
-- [Markdown 和 KaTeX](references/markdown-katex.md)：用法、示例与转义。
-- [原生引用](references/native-quoting.md)：引用与提及的组合。
+根目录只放 README 和技能入口；具体操作手册集中放在 `references/`。
+
+- [SKILL.md](SKILL.md)：按任务选文档、确认权限和变更、核对操作结果。
+- [引用、提及与回复路由](references/reply-routing.md) · [原生引用细节](references/native-quoting.md)
+- [回复排版](references/presentation.md) · [Markdown 和 KaTeX 示例](references/markdown-katex.md)
+- [按钮卡片与回调](references/button-cards.md) · [图片素材与图文卡片](references/media-and-image-cards.md)
+- [全局菜单](references/menus.md) · [元数据与消息撤回](references/metadata-and-recall.md)
 
 ## 使用限制
 
